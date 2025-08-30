@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Academia Power Gym</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <header>
+        <button id="btn-home">Home</button>
+        <button id="btn-horarios">Horários</button>
+        <button id="btn-contato">Contato</button>
+    </header>
+
+    <main>
+        <!-- Página Home -->
+        <section id="home-page" class="page active">
+            <div class="carousel-container" aria-label="Banner rotativo de pessoas treinando">
+                <div class="carousel-slide" id="carousel-slide">
+                    <img src="img/OIP (1).jpeg" alt="Descrição da imagem 1" />
+                    <img src="img/OIP (2).jpeg" alt="Descrição da imagem 2" />
+                    <img src="img/OIP (3).jpeg" alt="Descrição da imagem 3" />
+                    <!-- Para o carrossel infinito, repita a primeira imagem no final -->
+                    <img src="img/OIP (1).jpeg" alt="Descrição da imagem 1" />
+                  </div>
+                <button class="banner-button" id="btn-indique">Ganhe até 10 meses de academia</button>
+            </div>
+
+            <section class="countdown" aria-live="polite" aria-atomic="true" aria-label="Contador regressivo para data limite da campanha">
+                ⚡ Campanha válida até 22/09/2025 - Tempo restante: <span id="countdown-timer">Carregando...</span>
+            </section>
+
+            <section class="plans-section" aria-label="Planos de mensalidade">
+                <article class="plan-card" tabindex="0" aria-labelledby="plan1-name plan1-price">
+                    <div class="plan-price" id="plan1-price">R$49,99</div>
+                    <div class="plan-name" id="plan1-name">Semanal</div>
+                </article>
+                <article class="plan-card" tabindex="0" aria-labelledby="plan2-name plan2-price">
+                    <div class="plan-price" id="plan2-price">R$139,99</div>
+                    <div class="plan-name" id="plan2-name">Mensal</div>
+                </article>
+                <article class="plan-card" tabindex="0" aria-labelledby="plan3-name plan3-price">
+                    <div class="plan-price" id="plan3-price">R$119,99</div>
+                    <div class="plan-name" id="plan3-name">Anual</div>
+                    <div class="plan-subtext">por mês – Anual</div>
+                </article>
+            </section>
+        </section>
+
+        <!-- Página Horários -->
+        <section id="horarios-page" class="page">
+            <div class="info-page">
+                <h2>⏰ Nossos Horários</h2>
+                <div class="info-content">
+                    <h3>Funcionamento da Academia</h3>
+                    <p><strong>Segunda a Sexta:</strong> 6h às 22h</p>
+                    <p><strong>Sábado:</strong> 8h às 14h</p>
+                    <p><strong>Domingo:</strong> Fechado</p>
+                    
+                    <h3>Horários das Aulas</h3>
+                    <p><strong>Musculação:</strong> Seg a Sex - 6h às 21h30</p>
+                    <p><strong>Aeróbico:</strong> Seg a Sex - 7h, 9h, 15h, 19h</p>
+                    <p><strong>Funcional:</strong> Seg, Qua, Sex - 8h, 10h, 16h, 20h</p>
+                    <p><strong>Alongamento:</strong> Ter e Qui - 7h30, 17h30</p>
+                    
+                    <h3>Observações</h3>
+                    <p>• Última entrada permitida 30 minutos antes do fechamento</p>
+                    <p>• Feriados: consulte horários especiais</p>
+                    <p>• Matrículas abertas durante todo o horário de funcionamento</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Página Contato -->
+        <section id="contato-page" class="page">
+            <div class="info-page">
+                <h2>📞 Entre em Contato</h2>
+                <div class="info-content">
+                    <h3>Informações de Contato</h3>
+                    <p><strong>📍 Endereço:</strong> Rua da Academia, 123 - Centro, São Paulo - SP</p>
+                    <p><strong>📞 Telefone:</strong> (11) 99999-9999</p>
+                    <p><strong>📧 Email:</strong> contato@powergym.com.br</p>
+                    
+                    <h3>Redes Sociais</h3>
+                    <p>Siga-nos para ficar por dentro das novidades e promoções!</p>
+                    
+                    <div class="social-links">
+                        <a href="https://instagram.com/powergym" class="social-btn" target="_blank" rel="noopener noreferrer">
+                            📷 Instagram
+                        </a>
+                        <a href="https://wa.me/5511999999999" class="social-btn" target="_blank" rel="noopener noreferrer">
+                            💬 WhatsApp
+                        </a>
+                        <a href="https://facebook.com/powergym" class="social-btn" target="_blank" rel="noopener noreferrer">
+                            📘 Facebook
+                        </a>
+                    </div>
+
+                    <h3>Como Chegar</h3>
+                    <p>Estamos localizados no coração da cidade, próximo à estação de metrô Central.</p>
+                    <p>Estacionamento gratuito para clientes.</p>
+                    
+                    <h3>Horário de Atendimento</h3>
+                    <p>Segunda a Sexta: 8h às 20h</p>
+                    <p>Sábado: 9h às 13h</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-info">
+            <div>
+                <h3>Horários</h3>
+                <p>Segunda a Sexta: 6h - 22h</p>
+                <p>Sábado: 8h - 14h</p>
+                <p>Domingo: Fechado</p>
+            </div>
+            <div>
+                <h3>Contato</h3>
+                <p>Telefone: (11) 99999-9999</p>
+                <p>Instagram: <a href="https://instagram.com/powergym" target="_blank" rel="noopener noreferrer">@powergym</a></p>
+                <p>WhatsApp: <a href="https://wa.me/5511999999999" target="_blank" rel="noopener noreferrer">(11) 99999-9999</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Página de indicação -->
+    <div id="indicate-page" role="dialog" aria-modal="true" aria-labelledby="indicate-title" aria-describedby="indicate-desc">
+        <button class="close-btn" aria-label="Fechar página de indicação">&times;</button>
+        <div class="content">
+            <h1 id="indicate-title">🎯 Indique amigos e ganhe prêmios</h1>
+            <p class="expl" id="indicate-desc">Indique até 10 pessoas e ganhe benefícios exclusivos!</p>
+            
+            <div class="timeline" aria-label="Linha do tempo dos benefícios por indicações">
+                <div class="timeline-item">
+                    <strong>1 indicação</strong>
+                    <span>Camiseta exclusiva da academia</span>
+                </div>
+                <div class="timeline-item">
+                    <strong>2 indicações</strong>
+                    <span>+1 mês grátis de academia</span>
+                </div>
+                <div class="timeline-item">
+                    <strong>5 indicações</strong>
+                    <span>+3 meses grátis de academia</span>
+                </div>
+                <div class="timeline-item">
+                    <strong>10 indicações</strong>
+                    <span>Até 10 meses grátis de academia</span>
+                </div>
+            </div>
+            
+            <p class="indicated-benefit">✨ O indicado também ganha 30 dias grátis de academia!</p>
+            <p class="matriculas">* Matrículas abertas para novos alunos. Vagas limitadas!</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
